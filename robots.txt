@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://azammuhammadjonov77-debug.github.io/kasbiygram-portal/sitemap.xml
